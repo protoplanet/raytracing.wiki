@@ -19,8 +19,10 @@ How to start using the code
 - ray_plot.py (functions for plotting)
 - ray_param.py (parameter file for the ray tracing)
 
-3. Open your command line and start ipython
+3. Choose parameters for simulation in ray_param.py
 
-4. In the ipython terminal execute "run ray_main.py"
+4. Open your command line and start ipython
 
-5. Wait for the results to appear in a graphical windows
+5. In the ipython terminal execute "run ray_main.py"
+
+6. Wait for the results to appear in a graphical windows
