@@ -11,7 +11,7 @@ How to start using the code
 1. Download and install python e.g. use the Anaconda distribution https://www.continuum.io/downloads 
 (It has all the required depedencies and all required libraries ready to go)
 
-2. Download the entire soure code consisting of:
+2. Download the entire source code consisting of:
 
 - ray_main.py (main code)
 - ray_fnct.py (functions used by the main code)
@@ -19,7 +19,7 @@ How to start using the code
 - ray_plot.py (functions for plotting)
 - ray_param.py (parameter file for the ray tracing)
 
-3. Choose parameters for simulation in ray_param.py
+3. Choose parameters for simulation in ray_param.dat
 
 4. Open your command line and start ipython
 
